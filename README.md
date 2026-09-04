@@ -74,25 +74,59 @@ and prediction.
 
 `Python` · `Pandas` · `NumPy` · `Scikit-learn` · `Random Forest`
 
+A classification model that identifies fraudulent credit card
+transactions in real-world transaction data, achieving **95%
+precision** with the best-performing model.
+
 **The problem:**  
-Fraudulent transactions are rare compared with legitimate
-transactions, making fraud detection a challenging
-classification problem.
+Fraudulent transactions are rare compared to legitimate ones,
+making fraud detection a challenging classification problem.
+A model can appear highly accurate while still failing to
+identify actual fraudulent transactions. This project focuses
+on handling that imbalance and evaluating the model using
+metrics that matter for fraud detection.
 
-**What I built:**
+**What I did:**
 
-- Exploratory Data Analysis
-- Missing-value analysis
-- Class distribution analysis
-- Feature scaling using StandardScaler
-- Train-test split
-- Multiple classification models
-- Model comparison
-- Fraud prediction
+- Performed **data preprocessing, feature engineering, and data wrangling**
+  on transaction data
+- Performed **Exploratory Data Analysis (EDA)**
+- Analyzed the distribution of legitimate and fraudulent transactions
+- Handled **class imbalance** in the dataset
+- Applied **feature scaling using StandardScaler**
+- Split the dataset into training and testing sets
+- Trained and compared multiple classification models:
+  **Logistic Regression, KNN, Decision Tree, and Random Forest**
+- Evaluated each model using **Precision, Recall, and F1-Score**
+- Compared model performance to identify the best classifier
+- Selected **Random Forest** as the best-performing model
+- Used the selected model to identify potentially fraudulent transactions
+
+**🏆 Best Model — Random Forest**
+
+| Metric | Score |
+|---|---:|
+| **Precision** | **95%** |
+| **Recall** | **79%** |
+| **F1-Score** | **86%** |
+
+**Key Takeaway:**
+
+Random Forest provided the best performance among the tested
+models, achieving **95% precision**, **79% recall**, and an
+**86% F1-score**. Based on the evaluation, Random Forest was
+selected as the final model for fraud detection.
+
+**Tech & Skills:**
+
+`Python` · `Pandas` · `NumPy` · `Scikit-learn` · `StandardScaler`
+· `EDA` · `Feature Engineering` · `Classification`
+· `Model Comparison` · `Precision` · `Recall` · `F1-Score`
+· `Imbalanced Data` · `Random Forest`
 
 **Workflow:**
 
-`Transaction Data → EDA → Preprocessing → Model Training → Evaluation → Fraud Prediction`
+`Transaction Data → EDA → Preprocessing → Feature Scaling → Model Training → Model Comparison → Evaluation → Fraud Prediction`
 
 [View Project →](https://github.com/vnsh223/credit-card-fraud-detection)
 

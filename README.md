@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:E0AC69&height=220&section=header&text=Vansh%20Kumar&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=I%20build%20projects%20to%20turn%20what%20I%20learn%20into%20something%20real&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="banner" />
 
 <a href="https://github.com/vnsh223">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=E0AC69&center=true&vCenter=true&width=720&lines=Generative+AI+%7C+RAG+%7C+LangChain;Learn+%E2%86%92+Build+%E2%86%92+Break+%E2%86%92+Debug+%E2%86%92+Deploy;BCA+student+shipping+real+AI+projects;Open+to+Data+Analyst+%2F+ML+internships" alt="typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=E0AC69&center=true&vCenter=true&width=720&lines=Generative+AI+%7C+RAG+%7C+LangChain;Learn+%E2%86%92+Build+%E2%86%92+Break+%E2%86%92+Debug+%E2%86%92+Deploy;BCA+student+shipping+real+AI+projects;Open+to+AI+Engineer+roles" alt="typing animation" />
 </a>
 
 <br/>
@@ -27,7 +27,7 @@ class Vansh:
     focus     = ["Data Science", "Machine Learning", "Generative AI", "RAG"]
     approach  = "Learn → Build → Break → Debug → Understand → Deploy"
     currently = "Building AI apps that answer questions from real documents"
-    open_to   = ["Data Analyst roles", "ML / GenAI internships"]
+    open_to   = ["AI Engineer roles"]
 
     def motto(self):
         return "If it didn't break at least once, I didn't learn it yet."
@@ -105,7 +105,7 @@ flowchart LR
 
 - 🔭 Building and improving **TrustRAG AI** (evaluation, reliability, deployment)
 - 🌱 Going deeper into **RAG evaluation, agents, and SQL**
-- 💼 Looking for **Data Analyst / ML / GenAI internships** in Delhi NCR
+- 💼 Looking for **AI Engineer** roles in Delhi NCR
 - 💬 Ask me about **RAG, LangChain, or debugging at 2 AM**
 
 ---

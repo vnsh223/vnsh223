@@ -90,21 +90,14 @@ flowchart LR
 
 ---
 
-## 📊 GitHub Activity
+## 🧠 What Building These Taught Me
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=vnsh223&theme=dark&hide_border=true&background=0d1117&ring=E0AC69&fire=E0AC69&currStreakLabel=E0AC69&sideLabels=E0AC69&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" alt="GitHub streak" />
-
-<br/><br/>
-
-<img src="https://ghchart.rshah.org/E0AC69/vnsh223" alt="Contribution graph" width="95%" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/github/followers/vnsh223?style=for-the-badge&logo=github&logoColor=E0AC69&color=0d1117&labelColor=0d1117" alt="Followers" />
-
-</div>
+| The problem I ran into | What I did about it |
+|---|---|
+| A RAG app can sound confident and still be wrong | Added an **LLM-as-judge** step in TrustRAG AI, where a second model checks the answers before I trust them |
+| Answer quality depends on what gets retrieved | Worked on **retrieval with ChromaDB** instead of only tweaking prompts |
+| An AI agent needs structure, not just a prompt | Built the Smart Developer Assistant with **LangChain tools and a FastAPI backend** |
+| My evaluation runner failed in ways I didn't expect | Learned to **debug the pipeline step by step** until I understood each failure |
 
 ---
 

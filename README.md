@@ -90,12 +90,19 @@ flowchart LR
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=vnsh223&show_icons=true&hide_border=true&bg_color=0d1117&title_color=E0AC69&icon_color=E0AC69&text_color=c9d1d9" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vnsh223&layout=compact&hide_border=true&bg_color=0d1117&title_color=E0AC69&text_color=c9d1d9" />
+<img src="https://streak-stats.demolab.com?user=vnsh223&theme=dark&hide_border=true&background=0d1117&ring=E0AC69&fire=E0AC69&currStreakLabel=E0AC69&sideLabels=E0AC69&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" alt="GitHub streak" />
+
+<br/><br/>
+
+<img src="https://ghchart.rshah.org/E0AC69/vnsh223" alt="Contribution graph" width="95%" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/github/followers/vnsh223?style=for-the-badge&logo=github&logoColor=E0AC69&color=0d1117&labelColor=0d1117" alt="Followers" />
 
 </div>
 
@@ -105,8 +112,8 @@ flowchart LR
 
 - 🔭 Building and improving **TrustRAG AI** (evaluation, reliability, deployment)
 - 🌱 Going deeper into **RAG evaluation, agents, and SQL**
-- 💼 Looking for **AI Engineer** roles in Delhi NCR
-- 💬 Ask me about **RAG, LangChain, or debugging at 2 AM**
+- 💼 Looking for **AI Engineer** roles in **Delhi NCR (Gurugram, Noida)** or **remote**
+- 🤝 Open to collaborating on **GenAI and RAG projects**
 
 ---
 

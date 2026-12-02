@@ -1,403 +1,122 @@
-# Hi, I'm Vansh Kumar 👋
+<!-- Header banner -->
+<div align="center">
 
-### I build projects to turn what I learn into something real.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:E0AC69&height=220&section=header&text=Vansh%20Kumar&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=I%20build%20projects%20to%20turn%20what%20I%20learn%20into%20something%20real&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="banner" />
 
-> Data Science · Machine Learning · Generative AI · RAG · Python
+<a href="https://github.com/vnsh223">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=E0AC69&center=true&vCenter=true&width=720&lines=Generative+AI+%7C+RAG+%7C+LangChain;Learn+%E2%86%92+Build+%E2%86%92+Break+%E2%86%92+Debug+%E2%86%92+Deploy;BCA+student+shipping+real+AI+projects;Open+to+Data+Analyst+%2F+ML+internships" alt="typing animation" />
+</a>
 
-📍 India | 📧 vansh20062206@gmail.com | 💼 [LinkedIn](https://www.linkedin.com/in/vansh6994/) | 🐙 [GitHub](https://github.com/vnsh223)
+<br/>
 
----
+<a href="https://www.linkedin.com/in/vanshkumar01/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:vansh20062206@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-E0AC69?style=for-the-badge&logo=gmail&logoColor=0d1117" /></a>
+<img src="https://komarev.com/ghpvc/?username=vnsh223&label=Profile%20Views&color=E0AC69&style=for-the-badge" />
 
-## ⚡ What I Actually Do
-
-I'm a BCA student focused on **Data Science, Machine Learning,
-and Generative AI**.
-
-While learning concepts, I try to turn them into practical
-projects that solve real problems.
-
-Currently exploring:
-
-`Machine Learning` · `Generative AI` · `RAG` · `LangChain`
-· `Vector Databases` · `FastAPI` · `Data Analysis`
-
-My approach is simple:
-
-> **Learn → Build → Break → Debug → Understand → Deploy**
+</div>
 
 ---
 
-## 🎯 What I'm Focused On
+## `~/whoami`
 
-| Area | What I'm Learning |
-|---|---|
-| 📊 Data Science | Data Analysis · EDA · Statistics · Feature Engineering |
-| 🤖 Machine Learning | Classification · Regression · Ensemble Models · Model Evaluation |
-| 🧠 Generative AI | LLMs · Prompt Engineering · AI Applications |
-| 🔎 RAG | Embeddings · Vector Databases · Retrieval · LangChain |
-| ⚡ Backend | FastAPI · REST APIs · API Integration |
-| 🚀 Deployment | Streamlit · GitHub · Cloud Deployment |
+```python
+class Vansh:
+    name      = "Vansh Kumar"
+    location  = "India 🇮🇳"
+    studying  = "BCA (5th semester)"
+    focus     = ["Data Science", "Machine Learning", "Generative AI", "RAG"]
+    approach  = "Learn → Build → Break → Debug → Understand → Deploy"
+    currently = "Building AI apps that answer questions from real documents"
+    open_to   = ["Data Analyst roles", "ML / GenAI internships"]
 
----
-
-## 🚀 Projects
-
-### 🔹 AutoML Web Application
-
-`Python` · `Streamlit` · `MLJAR AutoML` · `Pandas` · `Scikit-learn`
-
-**The problem:**  
-Building machine learning models usually requires several
-steps such as preprocessing, model training, evaluation,
-and prediction.
-
-**What I built:**
-
-- CSV dataset upload
-- Automatic data preprocessing
-- Automated model training
-- Model evaluation
-- Best-model selection
-- Model download
-- Prediction on new data
-- Interactive Streamlit interface
-
-**Workflow:**
-
-`Dataset → Preprocessing → AutoML → Model Training → Evaluation → Prediction`
-
-[View Project →](https://github.com/vnsh223/automl-app)
-
----
-
-### 🔹 💳 Credit Card Fraud Detection
-
-`Python` · `Pandas` · `NumPy` · `Scikit-learn` · `Random Forest`
-
-A classification model that identifies fraudulent credit card
-transactions in real-world transaction data, achieving **95%
-precision** with the best-performing model.
-
-**The problem:**  
-Fraudulent transactions are rare compared to legitimate ones,
-making fraud detection a challenging classification problem.
-A model can appear highly accurate while still failing to
-identify actual fraudulent transactions. This project focuses
-on handling that imbalance and evaluating the model using
-metrics that matter for fraud detection.
-
-**What I did:**
-
-- Performed **data preprocessing, feature engineering, and data wrangling**
-  on transaction data
-- Performed **Exploratory Data Analysis (EDA)**
-- Analyzed the distribution of legitimate and fraudulent transactions
-- Handled **class imbalance** in the dataset
-- Applied **feature scaling using StandardScaler**
-- Split the dataset into training and testing sets
-- Trained and compared multiple classification models:
-  **Logistic Regression, KNN, Decision Tree, and Random Forest**
-- Evaluated each model using **Precision, Recall, and F1-Score**
-- Compared model performance to identify the best classifier
-- Selected **Random Forest** as the best-performing model
-- Used the selected model to identify potentially fraudulent transactions
-
-**🏆 Best Model — Random Forest**
-
-| Metric | Score |
-|---|---:|
-| **Precision** | **95%** |
-| **Recall** | **79%** |
-| **F1-Score** | **86%** |
-
-**Key Takeaway:**
-
-Random Forest provided the best performance among the tested
-models, achieving **95% precision**, **79% recall**, and an
-**86% F1-score**. Based on the evaluation, Random Forest was
-selected as the final model for fraud detection.
-
-**Tech & Skills:**
-
-`Python` · `Pandas` · `NumPy` · `Scikit-learn` · `StandardScaler`
-· `EDA` · `Feature Engineering` · `Classification`
-· `Model Comparison` · `Precision` · `Recall` · `F1-Score`
-· `Imbalanced Data` · `Random Forest`
-
-**Workflow:**
-
-`Transaction Data → EDA → Preprocessing → Feature Scaling → Model Training → Model Comparison → Evaluation → Fraud Prediction`
-
-[View Project →](https://github.com/vnsh223/credit-card-fraud-detection)
-
----
-
-### 🔹 📰 Fake News Detection
-
-`Python` · `NLP` · `TF-IDF` · `Logistic Regression` · `Streamlit`
-
-**The problem:**  
-It can be difficult to manually determine whether an online
-news article is real or fake.
-
-**What I built:**
-
-- Text preprocessing
-- NLP-based feature engineering
-- TF-IDF vectorization
-- Logistic Regression classification
-- Model evaluation
-- Confidence score
-- Interactive Streamlit application
-
-**Dataset:**  
-More than 44,000 news articles.
-
-**Model Performance:**
-
-`Accuracy: 98.33%`
-
-[View Project →](https://github.com/vnsh223/fake-news-detection)
-
----
-
-### 🔹 🏦 Loan Approval Prediction
-
-`Python` · `Pandas` · `NumPy` · `Scikit-learn` · `Machine Learning`
-
-**The problem:**  
-Financial institutions need to evaluate whether an applicant
-is likely to qualify for a loan based on applicant and financial
-information.
-
-**What I built:**
-
-- Data preprocessing
-- Exploratory Data Analysis
-- Feature engineering
-- Machine Learning classification
-- Model evaluation
-- Loan approval prediction
-
-[View Project →](https://github.com/vnsh223/loan-approval-prediction-ml)
-
----
-
-## 🧠 Generative AI & RAG
-
-I'm currently expanding from traditional Machine Learning
-towards **Generative AI applications**.
-
-### What I'm learning:
-
-`LLMs` → `Embeddings` → `Vector Databases` → `RAG`
-→ `LangChain` → `AI Applications`
-
-I'm particularly interested in understanding how a complete
-RAG system works:
-
-```text
-Documents
-    ↓
-Document Loading
-    ↓
-Text Splitting
-    ↓
-Embeddings
-    ↓
-Vector Database
-    ↓
-Similarity Search
-    ↓
-Relevant Context
-    ↓
-LLM
-    ↓
-Final Answer
+    def motto(self):
+        return "If it didn't break at least once, I didn't learn it yet."
 ```
 
-I'm also exploring how to build these systems using
-**FastAPI, Streamlit, LangChain and vector databases**.
+---
+
+## 🔁 How I Work
+
+```mermaid
+flowchart LR
+    A([Learn]) --> B([Build]) --> C([Break]) --> D([Debug]) --> E([Understand]) --> F([Deploy])
+    F -. next idea .-> A
+    style A fill:#E0AC69,stroke:#E0AC69,color:#0d1117
+    style B fill:#E0AC69,stroke:#E0AC69,color:#0d1117
+    style C fill:#E0AC69,stroke:#E0AC69,color:#0d1117
+    style D fill:#E0AC69,stroke:#E0AC69,color:#0d1117
+    style E fill:#E0AC69,stroke:#E0AC69,color:#0d1117
+    style F fill:#E0AC69,stroke:#E0AC69,color:#0d1117
+```
 
 ---
 
-## 🛠️ Tech Stack
+## 🚀 Featured Projects
 
-| Category | Technologies |
-|---|---|
-| **Languages** | Python · SQL · Java · C++ |
-| **Data Science** | Pandas · NumPy · Matplotlib · Seaborn |
-| **Machine Learning** | Scikit-learn · Random Forest · Logistic Regression · XGBoost · LightGBM |
-| **Deep Learning** | Neural Networks · TensorFlow · Keras |
-| **NLP** | NLP · TF-IDF · Text Preprocessing |
-| **Generative AI** | LLMs · Prompt Engineering · Generative AI |
-| **RAG & AI** | RAG · LangChain · ChromaDB · Embeddings · Sentence Transformers |
-| **Backend** | FastAPI · REST APIs |
-| **Web Apps** | Streamlit |
-| **Databases** | MySQL · PostgreSQL · MongoDB |
-| **Visualization** | Power BI · Matplotlib · Seaborn |
-| **Tools** | Git · GitHub · VS Code · Jupyter Notebook · Google Colab |
-
----
-
-## 📚 Currently Learning
-
-### 🤖 Generative AI
-
-- Large Language Models
-- Prompt Engineering
-- Embeddings
-- Vector Databases
-- Retrieval-Augmented Generation
-- LangChain
-- AI Agents
-
-### ⚡ Backend & Deployment
-
-- FastAPI
-- REST APIs
-- API Integration
-- Cloud Deployment
-- Production-ready AI applications
-
-### 🧩 Problem Solving
-
-- Data Structures & Algorithms
-- LeetCode
-- Time & Space Complexity
-- Algorithmic Problem Solving
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛡️ TrustRAG AI</h3>
+      <p>Document intelligence app that answers from your files <b>and checks its own answers</b> using an LLM judge.</p>
+      <p><code>FastAPI</code> · <code>Next.js</code> · <code>ChromaDB</code> · <code>Qwen</code> · <code>Groq</code></p>
+      <a href="https://github.com/vnsh223?tab=repositories"><b>View Repo →</b></a>
+      <!-- replace the link above with your exact TrustRAG repo URL -->
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 Smart Developer Assistant</h3>
+      <p>An AI agent that helps developers understand and work with codebases using retrieval + tools.</p>
+      <p><code>LangChain</code> · <code>Groq</code> · <code>FastAPI</code> · <code>Chroma</code></p>
+      <a href="https://github.com/vnsh223/smart-developer-assistant"><b>View Repo →</b></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🎓 Education
+## 🧰 Tech Stack
 
-### Bachelor of Computer Applications (BCA)
+<div align="center">
 
-**MERI College · MDU University**
+<img src="https://skillicons.dev/icons?i=python,fastapi,nextjs,react,js,git,github,vscode,postgres,mysql&theme=dark" /><br/><br/>
 
-**2024 – 2027**
+![LangChain](https://img.shields.io/badge/LangChain-0d1117?style=for-the-badge&logo=langchain&logoColor=E0AC69)
+![Groq](https://img.shields.io/badge/Groq-0d1117?style=for-the-badge&logoColor=E0AC69)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-0d1117?style=for-the-badge&logoColor=E0AC69)
+![Pandas](https://img.shields.io/badge/Pandas-0d1117?style=for-the-badge&logo=pandas&logoColor=E0AC69)
+![NumPy](https://img.shields.io/badge/NumPy-0d1117?style=for-the-badge&logo=numpy&logoColor=E0AC69)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0d1117?style=for-the-badge&logo=scikitlearn&logoColor=E0AC69)
 
-Currently building a strong foundation in:
-
-`Python` · `Data Structures & Algorithms` · `DBMS` · `SQL`
-· `Computer Networks` · `Machine Learning` · `Artificial Intelligence`
-
----
-
-## 💼 Experience
-
-### IBM SkillsBuild Big Data & Business Management Internship
-
-**BharatCares® × AICTE × IBM SkillsBuild**
-
-**6-Week Internship**
-
-- Gained practical exposure to Big Data concepts
-- Explored business management and data-driven decision making
-- Worked with concepts related to data and business analytics
-- Developed a better understanding of how technology and data
-  are applied in business environments
-
----
-
-## 🏆 Certifications & Learning
-
-- IBM SkillsBuild Big Data & Business Management Internship
-- IBM SkillsBuild Programs
-- Data Science & Machine Learning learning projects
-- Kaggle Machine Learning projects
+</div>
 
 ---
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vnsh223&show_icons=true&hide_border=true&count_private=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vnsh223&layout=compact&hide_border=true" height="170"/>
-</p>
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=vnsh223&show_icons=true&hide_border=true&bg_color=0d1117&title_color=E0AC69&icon_color=E0AC69&text_color=c9d1d9" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vnsh223&layout=compact&hide_border=true&bg_color=0d1117&title_color=E0AC69&text_color=c9d1d9" />
+
+</div>
 
 ---
 
-## 📈 My Learning Journey
+## 🎯 Currently
 
-```text
-Python
-   ↓
-Data Analysis
-   ↓
-Machine Learning
-   ↓
-Deep Learning
-   ↓
-Generative AI
-   ↓
-RAG
-   ↓
-Vector Databases
-   ↓
-LangChain
-   ↓
-AI Applications
-   ↓
-Deployment
-```
-
-I'm continuously building projects to connect these concepts
-together instead of learning them in isolation.
+- 🔭 Building and improving **TrustRAG AI** (evaluation, reliability, deployment)
+- 🌱 Going deeper into **RAG evaluation, agents, and SQL**
+- 💼 Looking for **Data Analyst / ML / GenAI internships** in Delhi NCR
+- 💬 Ask me about **RAG, LangChain, or debugging at 2 AM**
 
 ---
 
-## 🌱 What I'm Working Towards
+<div align="center">
 
-I'm preparing myself for opportunities in:
+### 🤝 Let's connect
 
-- 📊 Data Science
-- 🤖 Machine Learning
-- 🧠 Generative AI
-- 🔎 AI Engineering
-- 📈 Data Analytics
+<a href="https://www.linkedin.com/in/vanshkumar01/"><img src="https://img.shields.io/badge/LinkedIn-vanshkumar01-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:vansh20062206@gmail.com"><img src="https://img.shields.io/badge/Gmail-vansh20062206-E0AC69?style=flat-square&logo=gmail&logoColor=0d1117" /></a>
 
-My goal is to become someone who can take a problem from:
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E0AC69,100:0d1117&height=120&section=footer" width="100%" alt="footer" />
 
-**Data → Analysis → Model → AI Application → Deployment**
-
----
-
-## 🧠 My Approach
-
-> **I learn by building.**
-
-I don't want to just know what a technology is.
-
-I want to understand:
-
-**Why was it created?**  
-**What problem does it solve?**  
-**How does it work internally?**  
-**When should I use it?**  
-**How can I build something with it?**
-
-Every project is a chance to answer those questions.
-
----
-
-## 🤝 Let's Connect
-
-If you're interested in **Data Science, Machine Learning,
-Generative AI, RAG or AI projects**, feel free to connect.
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/vansh6994/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:vansh20062206@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
-  </a>
-  <a href="https://github.com/vnsh223">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
-  </a>
-</p>
-
----
-
-> **Always learning. Always building. Always improving. 🚀**
+</div>
